@@ -1,0 +1,170 @@
+[
+  {
+    "id": "T01",
+    "message": "The first and last captions are both two seconds late.",
+    "specialist_resolution": {
+      "fix_id": "OFFSET",
+      "instruction": "Shift all cues by the signed offset and check at both ends."
+    }
+  },
+  {
+    "id": "T02",
+    "message": "Captions start in sync but are eight seconds late by the credits.",
+    "specialist_resolution": {
+      "fix_id": "DRIFT",
+      "instruction": "Match the subtitle timebase to the cut and verify two distant sync points."
+    }
+  },
+  {
+    "id": "T03",
+    "message": "My Vietnamese title displays as boxes, but copying it gives the correct text.",
+    "specialist_resolution": {
+      "fix_id": "GLYPHS",
+      "instruction": "Use a subtitle font covering the script and embed or package it for playback."
+    }
+  },
+  {
+    "id": "T04",
+    "message": "Vietnamese letters became sequences like Tiáº¿ng even when copied to another editor.",
+    "specialist_resolution": {
+      "fix_id": "ENCODING",
+      "instruction": "Reopen the source with its original encoding, then export as UTF-8 and verify the decoded text."
+    }
+  },
+  {
+    "id": "T05",
+    "message": "The file contains English and French tracks but my player starts in French.",
+    "specialist_resolution": {
+      "fix_id": "TRACK",
+      "instruction": "Select the subtitle track matching the requested language in the playback menu."
+    }
+  },
+  {
+    "id": "T06",
+    "message": "The words are visible in a still frame even after every subtitle track is disabled.",
+    "specialist_resolution": {
+      "fix_id": "BURNED",
+      "instruction": "Request a clean video master. Embedded picture text cannot be toggled with subtitle controls."
+    }
+  },
+  {
+    "id": "T07",
+    "message": "There is a sync issue; I have not compared two points yet."
+  },
+  {
+    "id": "T08",
+    "message": "The opener matches speech perfectly. Each reel drifts a little farther away."
+  },
+  {
+    "id": "T09",
+    "message": "Selecting these little squares and pasting in a different font shows the right letters."
+  },
+  {
+    "id": "T10",
+    "message": "Every font shows the same garbled accented letters after importing the old subtitle file."
+  },
+  {
+    "id": "T11",
+    "message": "I can pick the correct captions from the menu. How do I stop seeing the other language?"
+  },
+  {
+    "id": "T12",
+    "message": "I hid all caption streams, but the same letters stay in the picture."
+  },
+  {
+    "id": "T13",
+    "message": "Every subtitle lands 800 ms after the voice, even in the credits."
+  },
+  {
+    "id": "T14",
+    "message": "After an export some text looks odd. I have no screenshot or source file."
+  },
+  {
+    "id": "T15",
+    "message": "The exported captions lose some glyphs. In a typeface with Vietnamese support they render."
+  },
+  {
+    "id": "T16",
+    "message": "Pasting the text elsewhere reproduces the scrambled diacritics, not square glyphs."
+  },
+  {
+    "id": "T17",
+    "message": "My English captions exist under a second track, while Spanish opens first."
+  },
+  {
+    "id": "T18",
+    "message": "A raw decoded video frame already contains the subtitles."
+  },
+  {
+    "id": "T19",
+    "message": "Voices lead the text by exactly a second at both ends of my film."
+  },
+  {
+    "id": "T20",
+    "message": "A fixed shift repairs the ending but breaks the opening."
+  },
+  {
+    "id": "T21",
+    "message": "My subtitle project vanished from the project list after an update."
+  },
+  {
+    "id": "T22",
+    "message": "Đổi phông vẫn sai dấu; dán qua ứng dụng khác vẫn thấy chuỗi ký tự rác."
+  },
+  {
+    "id": "T23",
+    "message": "Danh sách có hai ngôn ngữ; trình phát đang chọn nhầm bản tiếng Pháp."
+  },
+  {
+    "id": "T24",
+    "message": "Tắt hết track phụ đề, chữ vẫn nằm trong ảnh chụp khung hình gốc."
+  },
+  {
+    "id": "T25",
+    "message": "Cả đầu và cuối phim, phụ đề đều xuất hiện muộn đúng hai giây."
+  },
+  {
+    "id": "T26",
+    "message": "Đầu phim khớp lời, càng về cuối phụ đề càng chạy chậm."
+  },
+  {
+    "id": "T27",
+    "message": "Chữ biến thành ô vuông; sao chép sang trình soạn thảo thì vẫn đúng dấu."
+  },
+  {
+    "id": "T28",
+    "message": "Can we recover a deleted recording from a broken memory card?"
+  },
+  {
+    "id": "T29",
+    "message": "Both subtitle streams are present and readable. The wrong one is active."
+  },
+  {
+    "id": "T30",
+    "message": "The file has no subtitle streams. The translated lines are part of the video pixels."
+  },
+  {
+    "id": "T31",
+    "message": "Moving the entire caption track left fixes both the opening and the ending."
+  },
+  {
+    "id": "T32",
+    "message": "The first cue is accurate. The lag increases steadily over ninety minutes."
+  },
+  {
+    "id": "T33",
+    "message": "The source characters survived. Only the player font draws tofu blocks."
+  },
+  {
+    "id": "T34",
+    "message": "The preview already says FranÃ§ais before I choose the export font."
+  },
+  {
+    "id": "T35",
+    "message": "Một dòng phụ đề trông lạ, mình chưa biết lỗi ở đâu."
+  },
+  {
+    "id": "T36",
+    "message": "Can I change the account used for the monthly invoice?"
+  }
+]

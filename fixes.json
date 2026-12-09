@@ -1,0 +1,8 @@
+{
+  "OFFSET": "Shift all cues by the signed offset and check at both ends.",
+  "DRIFT": "Match the subtitle timebase to the cut and verify two distant sync points.",
+  "GLYPHS": "Use a subtitle font covering the script and embed or package it for playback.",
+  "ENCODING": "Reopen the source with its original encoding, then export as UTF-8 and verify the decoded text.",
+  "TRACK": "Select the subtitle track matching the requested language in the playback menu.",
+  "BURNED": "Request a clean video master. Embedded picture text cannot be toggled with subtitle controls."
+}

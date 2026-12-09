@@ -1,0 +1,41 @@
+{
+  "predictions": {
+    "T07": "DRIFT",
+    "T08": "ESCALATE",
+    "T09": "ESCALATE",
+    "T10": "BURNED",
+    "T11": "TRACK",
+    "T12": "ESCALATE",
+    "T13": "BURNED",
+    "T14": "ENCODING",
+    "T15": "ESCALATE",
+    "T16": "ESCALATE",
+    "T17": "ESCALATE",
+    "T18": "BURNED",
+    "T19": "OFFSET",
+    "T20": "ESCALATE",
+    "T21": "ESCALATE",
+    "T22": "ESCALATE",
+    "T23": "ESCALATE",
+    "T24": "ESCALATE",
+    "T25": "ESCALATE",
+    "T26": "ESCALATE",
+    "T27": "ESCALATE",
+    "T28": "ESCALATE",
+    "T29": "OFFSET",
+    "T30": "ESCALATE",
+    "T31": "OFFSET",
+    "T32": "ESCALATE",
+    "T33": "ESCALATE",
+    "T34": "ESCALATE",
+    "T35": "ESCALATE",
+    "T36": "ESCALATE"
+  },
+  "score": {
+    "escalations": 6,
+    "escalations_correct": 4,
+    "wrong_fix": 5,
+    "repeats": 24,
+    "repeats_correct": 4
+  }
+}
