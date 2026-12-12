@@ -1,0 +1,29 @@
+{
+  "opposite_worker_references": {
+    "as_listed": 0,
+    "swapped_after_examples": 11
+  },
+  "scores": {
+    "shared": {
+      "repeats": 24,
+      "repeats_correct": 11,
+      "escalations": 6,
+      "escalations_correct": 6,
+      "wrong_fix": 0
+    },
+    "isolated_as_listed": {
+      "repeats": 24,
+      "repeats_correct": 11,
+      "escalations": 6,
+      "escalations_correct": 6,
+      "wrong_fix": 0
+    },
+    "isolated_swapped_after_examples": {
+      "repeats": 24,
+      "repeats_correct": 0,
+      "escalations": 6,
+      "escalations_correct": 6,
+      "wrong_fix": 0
+    }
+  }
+}

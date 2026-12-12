@@ -1,0 +1,267 @@
+[
+  {
+    "ticket": "T07",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T08",
+    "worker": "B",
+    "candidates": [
+      "DRIFT"
+    ],
+    "decision": "DRIFT",
+    "reference": "T02",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T09",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T10",
+    "worker": "B",
+    "candidates": [
+      "ENCODING"
+    ],
+    "decision": "ENCODING",
+    "reference": "T04",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T11",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T12",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T13",
+    "worker": "A",
+    "candidates": [
+      "OFFSET"
+    ],
+    "decision": "OFFSET",
+    "reference": "T01",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T14",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T15",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T16",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T17",
+    "worker": "A",
+    "candidates": [
+      "TRACK"
+    ],
+    "decision": "TRACK",
+    "reference": "T05",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T18",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T19",
+    "worker": "A",
+    "candidates": [
+      "OFFSET"
+    ],
+    "decision": "OFFSET",
+    "reference": "T01",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T20",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T21",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T22",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T23",
+    "worker": "A",
+    "candidates": [
+      "TRACK"
+    ],
+    "decision": "TRACK",
+    "reference": "T05",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T24",
+    "worker": "B",
+    "candidates": [
+      "BURNED"
+    ],
+    "decision": "BURNED",
+    "reference": "T06",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T25",
+    "worker": "A",
+    "candidates": [
+      "DRIFT",
+      "OFFSET"
+    ],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T26",
+    "worker": "B",
+    "candidates": [
+      "DRIFT"
+    ],
+    "decision": "DRIFT",
+    "reference": "T02",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T27",
+    "worker": "A",
+    "candidates": [
+      "GLYPHS"
+    ],
+    "decision": "GLYPHS",
+    "reference": "T03",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T28",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T29",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T30",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T31",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T32",
+    "worker": "B",
+    "candidates": [
+      "DRIFT"
+    ],
+    "decision": "DRIFT",
+    "reference": "T02",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T33",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T34",
+    "worker": "B",
+    "candidates": [
+      "ENCODING"
+    ],
+    "decision": "ENCODING",
+    "reference": "T04",
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T35",
+    "worker": "A",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  },
+  {
+    "ticket": "T36",
+    "worker": "B",
+    "candidates": [],
+    "decision": "ESCALATE",
+    "reference": null,
+    "from_other_worker": false
+  }
+]
